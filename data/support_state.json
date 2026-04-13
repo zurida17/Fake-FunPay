@@ -1,0 +1,45 @@
+{
+  "nextTicketId": 14,
+  "sessions": {
+    "1804397656": {
+      "awaiting": true,
+      "topicKey": "other_privacy",
+      "topicName": "other_privacy"
+    },
+    "1960372299": {
+      "awaiting": true,
+      "topicKey": "tech_notify",
+      "topicName": "tech_notify"
+    },
+    "8100363462": {
+      "awaiting": true,
+      "topicKey": "fin_withdraw",
+      "topicName": "fin_withdraw"
+    },
+    "8231862132": {
+      "awaiting": true,
+      "topicKey": "deal_find_user",
+      "topicName": "deal_find_user"
+    },
+    "5679014415": {
+      "awaiting": true,
+      "topicKey": "fin_topup",
+      "topicName": "fin_topup"
+    }
+  },
+  "ticketToUser": {
+    "1": 8100363462,
+    "2": 8100363462,
+    "3": 8100363462,
+    "4": 8100363462,
+    "5": 5679014415,
+    "6": 5679014415,
+    "7": 5679014415,
+    "8": 5679014415,
+    "9": 5679014415,
+    "10": 5679014415,
+    "11": 5679014415,
+    "12": 5679014415,
+    "13": 1804397656
+  }
+}
